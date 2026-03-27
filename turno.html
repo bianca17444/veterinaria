@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<form action="procesar_turno.php" method="POST">
+    Nombre mascota: <input type="text" name="nombre_mascota" required><br>
+
+    Especie:
+    <select name="especie" required>
+        <option>perro</option>
+        <option>gato</option>
+        <option>conejo</option>
+        <option>reptil</option>
+        <option>ave</option>
+        <option>otro</option>
+    </select><br>
+
+    Edad: <input type="number" name="edad" min="0" max="30" required><br>
+    Peso: <input type="number" name="peso" step="0.1" min="0" required><br>
+
+    Dueño: <input type="text" name="duenio" required><br>
+    Email: <input type="email" name="email" required><br>
+
+    Servicio:
+    <select name="servicio" required>
+        <option value="3500">consulta</option>
+        <option value="5000">vacuna</option>
+        <option value="25000">cirugia</option>
+        <option value="8000">internacion</option>
+        <option value="4000">peluqueria</option>
+    </select><br>
+
+    Mensaje: <textarea name="mensaje"></textarea><br>
+
+    <button type="submit">Enviar</button>
+</form>
+
+</body>
+</html>
